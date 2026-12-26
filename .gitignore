@@ -1,0 +1,9 @@
+.venv/
+.tools/
+.python/
+uv.zip
+__pycache__/
+
+.build-cache/
+.build-tools/
+ontario.osm.pbf
